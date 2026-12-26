@@ -1,0 +1,156 @@
+{
+  "owner": {
+    "fullName": "Devang Dinesh Ghongade",
+    "displayName": "Devang Ghongade",
+    "title": "Java Full Stack Developer | UI/UX Designer",
+    "status": "B.Tech CSE student · Developer & designer",
+    "intro": "I’m Devang Dinesh Ghongade, a B.Tech CSE student building practical web applications while developing my skills in Java full-stack development, React, and UI/UX design.",
+    "aboutLead": "I’m building toward a career as a Java Full Stack Developer, combining frontend development with a thoughtful approach to interface design.",
+    "about": "I’m pursuing a B.Tech in Computer Science Engineering at P.R. Pote Patil College of Engineering & Management, with expected graduation in 2028 and a current CGPA of 8.93. I’m building toward a Java Full Stack Developer career and developing my frontend skills with JavaScript and React.js. My project work helps me apply those skills to practical web applications. I also work with SQL and database fundamentals, and use Figma in my UI/UX design practice. I’m interested in AI-integrated applications and continue to strengthen my Java DSA and problem-solving through practice.",
+    "focus": ["Java & DSA", "React & frontend", "Full-stack projects", "UI/UX · Figma", "SQL & databases", "Practical AI applications"],
+    "photos": {
+      "hero": {
+        "src": "assets/images/profile-main.jpg",
+        "enabled": true
+      },
+      "about": {
+        "src": "assets/images/profile-about.jpg",
+        "enabled": true
+      }
+    },
+    "email": "devangghongade006@gmail.com",
+    "resume": "assets/Resume/Devang_Resume.pdf",
+    "social": {
+      "github": "https://github.com/Devang-Ghongade",
+      "linkedin": "https://www.linkedin.com/in/devang-ghongade-aa394b453/",
+      "leetcode": "https://leetcode.com/u/Devang_Ghongade/"
+    }
+  },
+  "socialLinks": {
+    "github": "https://github.com/Devang-Ghongade",
+    "linkedin": "https://www.linkedin.com/in/devang-ghongade-aa394b453/",
+    "leetcode": "https://leetcode.com/u/Devang_Ghongade/"
+  },
+  "education": {
+    "degree": "B.Tech in Computer Science Engineering",
+    "shortDegree": "B.Tech CSE",
+    "institution": "P.R. Pote Patil College of Engineering & Management",
+    "location": null,
+    "startYear": null,
+    "expectedGraduation": 2028,
+    "cgpa": 8.93
+  },
+  "skills": [
+    { "name": "Java", "category": "Development" },
+    { "name": "JavaScript", "category": "Development" },
+    { "name": "React.js", "category": "Development" },
+    { "name": "HTML", "category": "Development" },
+    { "name": "CSS", "category": "Development" },
+    { "name": "SQL / MySQL", "category": "Development" },
+    { "name": "Git & GitHub", "category": "Tools" },
+    { "name": "Figma", "category": "Design" },
+    { "name": "UI/UX Design", "category": "Design" }
+  ],
+  "projects": [
+    {
+      "name": "Airbnb Clone",
+      "slug": "airbnb-clone",
+      "number": "01",
+      "category": "WEB DEVELOPMENT",
+      "description": "A full-stack property rental and booking platform where users can search stays, save favorites, and manage bookings.",
+      "overview": "An Airbnb-inspired property rental platform with a React client and an Express/MongoDB backend. The public repository documents user authentication, listing search, favorites, and booking workflows.",
+      "problem": "The project brings property discovery, availability checks, and booking management into one web application.",
+      "solution": "Users can browse listings, search by destination and trip details, save properties, and create or manage bookings through authenticated flows.",
+      "features": ["User registration and login", "Property listings and detail pages", "Search by destination, dates, and guest capacity", "Favorites", "Create, view, and cancel bookings", "Profile management", "Server-side availability and booking validation"],
+      "technologies": ["React", "Vite", "JavaScript", "React Router", "Context API", "CSS", "Node.js", "Express", "MongoDB Atlas", "Mongoose", "JWT", "bcryptjs"],
+      "developmentHighlights": ["Client and server are maintained as separate applications.", "Booking dates, guest capacity, and prices are validated on the server.", "Overlapping confirmed bookings are prevented."],
+      "contribution": "I contributed to developing a full-stack property rental platform using React.js, Node.js, Express.js, and MongoDB. I worked on the frontend, user authentication, login and registration functionality, JWT-based authentication, password hashing, protected routes, and integration between frontend and backend APIs.",
+      "thumbnail": "assets/Project_image/airbnb.png",
+      "repository": "https://github.com/Devang-Ghongade/airbnb-clone",
+      "liveDemo": null,
+      "screenshots": []
+    },
+    {
+      "name": "BuildEstate",
+      "slug": "buildestate",
+      "number": "02",
+      "category": "REAL ESTATE PLATFORM",
+      "description": "A full-stack property marketplace with home discovery, search and filters, saved listings, owner tools, and admin review workflows.",
+      "overview": "BuildEstate is a responsive Indian property marketplace. Its public source includes a React and TypeScript client, an Express API, and MongoDB/Mongoose data models.",
+      "problem": "Home seekers need to compare properties by location, type, budget, and other practical details; property owners also need a way to manage listings.",
+      "solution": "The application provides searchable property listings, detail galleries, saved homes, inquiries, owner listing tools, and an admin workflow for property review.",
+      "features": ["Property discovery and detail galleries", "Search, filtering, pagination, and price sorting", "Registration and login", "Saved properties", "User dashboard", "Add and edit property listings", "Admin property approval and management", "Contact and viewing inquiries"],
+      "technologies": ["React", "TypeScript", "Vite", "Tailwind CSS", "React Router", "Node.js", "Express", "MongoDB", "Mongoose", "JWT", "bcryptjs", "Zod"],
+      "developmentHighlights": ["The frontend and API are separate application layers.", "Property routes validate listing data and search filters.", "The source includes owner-scoped listing operations and admin approval workflows."],
+      "contribution": "I contributed to developing and improving a full-stack real estate platform using React.js, TypeScript, Tailwind CSS, Node.js, Express.js, and MongoDB. My work involved frontend development, UI/UX improvements, property discovery, search and filtering, user authentication, property management, and admin panel workflows.",
+      "thumbnail": "assets/Project_image/estate.png",
+      "repository": "https://github.com/Devang-Ghongade/BuildEstate",
+      "liveDemo": null,
+      "screenshots": []
+    }
+  ],
+  "certifications": [
+    {
+      "title": "Networking Virtual Internship",
+      "issuer": null,
+      "organization": "Zscaler",
+      "certificateId": "46a3ba6a1c62541e46bc",
+      "date": null,
+      "description": null,
+      "thumbnail": "assets/certificates/networking-certificate.jpg",
+      "pdfUrl": null,
+      "credentialUrl": "https://certificate.eduskillsfoundation.org/verify/46a3ba6a1c62541e46bc/46a3ba6a1c62541e46bc"
+    },
+    {
+      "title": "Python Full Stack Developer Virtual Internship",
+      "issuer": null,
+      "organization": "EduSkills",
+      "certificateId": "49feb6ccf17dd64a676e",
+      "date": null,
+      "description": null,
+  
+      "thumbnail": "assets/certificates/python-full-stack-certificate.jpg",
+      "pdfUrl": null,
+      "credentialUrl": "https://certificate.eduskillsfoundation.org/verify/49feb6ccf17dd64a676e/49feb6ccf17dd64a676e"
+    },
+    {
+      "title": "CyberSecurity Virtual Internship",
+      "issuer": null,
+      "organization": "Palo Alto Networks",
+      "certificateId": "40499837a8e0547d06f6",
+      "date": null,
+      "description": null,
+      "thumbnail": "assets/certificates/cybersecurity-certificate.jpg",
+      "pdfUrl": null,
+      "credentialUrl": "https://certificate.eduskillsfoundation.org/verify/40499837a8e0547d06f6/40499837a8e0547d06f6"
+    },
+    {
+      "title": "MERN Full Stack Development With Project Virtual Internship",
+      "issuer": null,
+      "organization": "EduSkills",
+      "certificateId": "471c8561c2122b8b27e8",
+      "date": null,
+      "description": null,
+      "thumbnail": "assets/certificates/mern-full-stack-certificate.jpg",
+      "pdfUrl": null,
+      "credentialUrl": "https://certificate.eduskillsfoundation.org/verify/471c8561c2122b8b27e8/471c8561c2122b8b27e8"
+    }
+  ],
+  "achievements": [
+    {
+      "title": "Finalist",
+      "recognition": "Finalist",
+      "event": "I2I Competition 2025–26",
+      "organization": "BHU Institute / COEP",
+      "date": null,
+      "description": "The event title and institution/location wording are supplied as recorded; confirm the official title and exact venue before treating this recognition as verified.",
+      "status": "provisional",
+      "supportingImage": null,
+      "verificationLink": null
+    }
+  ],
+  "integrations": {
+    "githubUsername": "Devang-Ghongade",
+    "leetcodeUsername": "Devang_Ghongade"
+  }
+}
